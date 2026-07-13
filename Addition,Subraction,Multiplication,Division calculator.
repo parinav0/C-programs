@@ -11,3 +11,4 @@ main()
 	e=a*b;
 	f=a/b;
 	printf("sum:%f\n sub:%f\n mul:%f\n div:%f\n",c,d,e,f);
+}
